@@ -1,0 +1,92 @@
+{
+  "version": "1.0.0",
+  "global": {
+    "allowNetwork": true,
+    "allowFileRead": true,
+    "allowFileWrite": true,
+    "allowTerminal": false,
+    "allowExternalLinks": true,
+    "allowAnalytics": false
+  },
+  "fileAccess": {
+    "allowedExtensions": ["*"],
+    "blockedPaths": [
+      "$HOME/.ssh",
+      "$HOME/.aws",
+      "$HOME/.gnupg",
+      "$HOME/.npm/_cacache",
+      "/etc/passwd",
+      "/etc/shadow",
+      "**/.env",
+      "**/node_modules/.cache"
+    ],
+    "maxFileSizeBytes": 104857600,
+    "requireConfirmationForWrite": false,
+    "workspaceRestricted": false
+  },
+  "terminalAccess": {
+    "requireConfirmation": true,
+    "allowedShells": ["zsh", "bash", "sh"],
+    "blockedCommands": [
+      "rm -rf /",
+      "dd if=* of=/dev/sda",
+      "mkfs",
+      ":(){ :|:& };:",
+      "curl.*--data.*password",
+      "wget.*--post-data.*password"
+    ],
+    "timeoutSeconds": 300,
+    "workingDirectory": ""
+  },
+  "networkAccess": {
+    "allowedHosts": ["*"],
+    "blockedHosts": [],
+    "allowWebSocket": true,
+    "maxRequestSizeBytes": 52428800
+  },
+  "providerPermissions": {
+    "anthropic": {
+      "allowImageInput": true,
+      "allowToolUse": true,
+      "rateLimitRpm": 50
+    },
+    "openai": {
+      "allowImageInput": true,
+      "allowToolUse": true,
+      "rateLimitRpm": 60
+    },
+    "minimax": {
+      "allowImageInput": true,
+      "allowToolUse": false,
+      "rateLimitRpm": 30
+    },
+    "ollama": {
+      "allowImageInput": false,
+      "allowToolUse": false,
+      "rateLimitRpm": 99999
+    },
+    "lmstudio": {
+      "allowImageInput": false,
+      "allowToolUse": false,
+      "rateLimitRpm": 99999
+    },
+    "openai-compatible": {
+      "allowImageInput": false,
+      "allowToolUse": false,
+      "rateLimitRpm": 100
+    }
+  },
+  "dangerousActions": {
+    "requireConfirmation": [
+      "delete_file",
+      "delete_directory",
+      "run_terminal",
+      "overwrite_system_file"
+    ],
+    "alwaysBlocked": [
+      "access_ssh_keys",
+      "access_credential_files",
+      "modify_etc"
+    ]
+  }
+}

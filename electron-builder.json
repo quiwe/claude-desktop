@@ -1,0 +1,39 @@
+{
+  "appId": "com.maoqiu.claude",
+  "productName": "Maoqiu Claude",
+  "directories": {
+    "output": "release"
+  },
+  "files": [
+    "out/**/*",
+    "dist/renderer/**/*",
+    "resources/**/*"
+  ],
+  "mac": {
+    "category": "public.app-category.developer-tools",
+    "target": ["dmg"],
+    "icon": "resources/AppIcon.icns"
+  },
+  "dmg": {
+    "contents": [
+      { "x": 130, "y": 220 },
+      { "x": 410, "y": 220, "type": "link", "path": "/Applications" }
+    ]
+  },
+  "win": {
+    "target": [
+      {
+        "target": "nsis",
+        "arch": ["x64"]
+      }
+    ],
+    "icon": "resources/AppIcon.ico"
+  },
+  "nsis": {
+    "oneClick": false,
+    "allowToChangeInstallationDirectory": true,
+    "installerIcon": "resources/AppIcon.ico",
+    "uninstallerIcon": "resources/AppIcon.ico",
+    "installerHeaderIcon": "resources/AppIcon.ico"
+  }
+}

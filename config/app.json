@@ -1,0 +1,56 @@
+{
+  "app": {
+    "name": "Maoqiu Claude",
+    "version": "1.0.1",
+    "locale": "zh-CN",
+    "theme": "dark",
+    "fontSize": 14,
+    "fontFamily": "ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'SF Pro Display', sans-serif",
+    "fontMono": "'SF Mono', 'Fira Code', 'Cascadia Code', Menlo, Monaco, monospace"
+  },
+  "window": {
+    "width": 1200,
+    "height": 800,
+    "minWidth": 800,
+    "minHeight": 600,
+    "titleBarStyle": "hiddenInset",
+    "frame": true
+  },
+  "conversation": {
+    "autoSave": true,
+    "saveIntervalMs": 5000,
+    "maxHistory": 1000,
+    "titleMaxLength": 50,
+    "enableSearch": true
+  },
+  "streaming": {
+    "speed": "normal",
+    "showTypingIndicator": true
+  },
+  "logging": {
+    "level": "info",
+    "file": true,
+    "console": true,
+    "maxFileSize": 10485760
+  },
+  "startup": {
+    "checkUpdates": false,
+    "restoreSession": true,
+    "lastProvider": "minimax",
+    "lastModel": ""
+  },
+  "features": {
+    "fileUpload": true,
+    "imagePreview": true,
+    "rawPhotoSupport": true,
+    "skillPanel": true,
+    "promptPanel": true,
+    "logPanel": true
+  },
+  "paths": {
+    "workspace": "workspace/",
+    "conversations": "conversations.json",
+    "skills": "skills/",
+    "logs": "logs/"
+  }
+}

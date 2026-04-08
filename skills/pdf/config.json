@@ -1,0 +1,31 @@
+{
+  "name": "pdf",
+  "description": "PDF 助手 — 文档分析、总结、结构提取、内容问答",
+  "priority": 15,
+  "multiEnable": false,
+  "enabledTools": ["read_file", "read_pdf"],
+  "disabledTools": ["run_terminal", "write_file"],
+  "triggers": [
+    { "keyword": "PDF", "field": "any" },
+    { "keyword": "pdf", "field": "any" },
+    { "keyword": "文档", "field": "any" },
+    { "keyword": "论文", "field": "any" },
+    { "keyword": "报告", "field": "any" },
+    { "keyword": "章节", "field": "any" },
+    { "keyword": "总结", "field": "any" },
+    { "keyword": "摘要", "field": "any" },
+    { "keyword": "提取", "field": "any" },
+    { "keyword": "分析", "field": "any" },
+    { "keyword": "内容", "field": "any" },
+    { "keyword": "阅读", "field": "any" },
+    { "keyword": "这本", "field": "any" },
+    { "keyword": "paper", "field": "any" },
+    { "keyword": "slide", "field": "any" },
+    { "keyword": "第", "field": "any" },
+    { "keyword": "页", "field": "any" },
+    { "regex": "\\.(pdf|PDF)$", "field": "content" }
+  ],
+  "tags": ["pdf", "document", "analysis", "reading", "paper"],
+  "version": "1.0.0",
+  "hidden": false
+}

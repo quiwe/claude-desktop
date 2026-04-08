@@ -1,0 +1,35 @@
+{
+  "name": "self-updating-skill",
+  "description": "根据用户反馈和交互模式自动优化技能定义，保持系统持续改进",
+  "priority": 95,
+  "tags": [
+    "meta",
+    "self-update",
+    "learning",
+    "adaptive",
+    "improvement"
+  ],
+  "triggers": [
+    {
+      "keyword": "记住",
+      "field": "content"
+    },
+    {
+      "keyword": "学习",
+      "field": "content"
+    },
+    {
+      "keyword": "下次这样",
+      "field": "content"
+    },
+    {
+      "keyword": "改进技能",
+      "field": "content"
+    },
+    {
+      "keyword": "优化",
+      "field": "content"
+    }
+  ],
+  "hidden": false
+}

@@ -1,0 +1,98 @@
+{
+  "theme": {
+    "mode": "dark",
+    "accentColor": "#3b82f6",
+    "accentHover": "#2563eb",
+    "accentSoft": "rgba(59,130,246,0.1)",
+    "radius": {
+      "sm": "6px",
+      "md": "10px",
+      "lg": "14px"
+    }
+  },
+  "colors": {
+    "dark": {
+      "canvas": "#1b1b1f",
+      "surface": "#242428",
+      "surfaceRaised": "#2e2e34",
+      "border": "#3a3a42",
+      "borderSubtle": "#2e2e34",
+      "textPrimary": "#e8e8ed",
+      "textSecondary": "#9898a4",
+      "textTertiary": "#6e6e7e",
+      "accent": "#3b82f6",
+      "accentHover": "#2563eb",
+      "accentSoft": "rgba(59,130,246,0.1)",
+      "error": "#d44e4e",
+      "warning": "#c48a2a",
+      "success": "#3dbd6e",
+      "userBg": "#2a2a70"
+    },
+    "light": {
+      "canvas": "#f7f7f8",
+      "surface": "#ffffff",
+      "surfaceRaised": "#f0f0f2",
+      "border": "#e4e4e8",
+      "borderSubtle": "#eeeeef",
+      "textPrimary": "#1a1a1f",
+      "textSecondary": "#5a5a6e",
+      "textTertiary": "#8e8ea0",
+      "accent": "#3b82f6",
+      "accentHover": "#2563eb",
+      "accentSoft": "rgba(59,130,246,0.08)",
+      "error": "#c0392b",
+      "warning": "#b07400",
+      "success": "#27ae60",
+      "userBg": "#dde4ff"
+    }
+  },
+  "fontSize": {
+    "base": 14,
+    "code": 12.5,
+    "small": 11,
+    "h1": 20,
+    "h2": 16,
+    "h3": 14
+  },
+  "layout": {
+    "sidebar": {
+      "width": 260,
+      "collapsible": true,
+      "collapsedWidth": 0
+    },
+    "contentMaxWidth": 780,
+    "composerMaxHeight": 200,
+    "messageMaxWidth": "100%"
+  },
+  "animation": {
+    "duration": {
+      "fast": "120ms",
+      "normal": "200ms",
+      "slow": "350ms"
+    },
+    "easing": "cubic-bezier(0.4, 0, 0.2, 1)"
+  },
+  "composer": {
+    "showUploadButton": true,
+    "showSkillButton": true,
+    "showModelSelector": true,
+    "showTokenCount": false,
+    "placeholder": "输入消息，按 Enter 发送，Shift+Enter 换行…"
+  },
+  "message": {
+    "showTimestamp": true,
+    "showAvatar": true,
+    "showCopyButton": true,
+    "renderMarkdown": true,
+    "renderMath": true,
+    "maxDisplayLength": 50000
+  },
+  "sidebar": {
+    "showSearch": true,
+    "showNewChat": true,
+    "showSettings": true,
+    "sortBy": "updatedAt",
+    "sortOrder": "desc",
+    "groupByDate": true
+  }
+}

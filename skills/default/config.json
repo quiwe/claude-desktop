@@ -1,0 +1,11 @@
+{
+  "name": "default",
+  "description": "通用助手 — 未命中专用 skill 时的默认行为",
+  "priority": 0,
+  "multiEnable": true,
+  "enabledTools": ["read_file", "write_file", "run_terminal", "list_directory"],
+  "disabledTools": [],
+  "tags": ["general", "default"],
+  "version": "1.0.0",
+  "hidden": false
+}

@@ -1,0 +1,84 @@
+{
+  "models": [
+    {
+      "id": "claude-sonnet-4-20250514",
+      "name": "Claude Sonnet 4",
+      "provider": "anthropic",
+      "vision": true,
+      "contextWindow": 200000,
+      "description": "Anthropic Claude Sonnet 4，平衡性能与成本"
+    },
+    {
+      "id": "claude-opus-4-20250514",
+      "name": "Claude Opus 4",
+      "provider": "anthropic",
+      "vision": true,
+      "contextWindow": 200000,
+      "description": "Anthropic Claude Opus 4，最强推理能力"
+    },
+    {
+      "id": "claude-haiku-4-20250514",
+      "name": "Claude Haiku 4",
+      "provider": "anthropic",
+      "vision": true,
+      "contextWindow": 200000,
+      "description": "Anthropic Claude Haiku 4，快速响应"
+    },
+    {
+      "id": "gpt-4o",
+      "name": "GPT-4o",
+      "provider": "openai",
+      "vision": true,
+      "contextWindow": 128000,
+      "description": "OpenAI GPT-4o，多模态旗舰模型"
+    },
+    {
+      "id": "gpt-4o-mini",
+      "name": "GPT-4o Mini",
+      "provider": "openai",
+      "vision": true,
+      "contextWindow": 128000,
+      "description": "OpenAI GPT-4o Mini，高性价比"
+    },
+    {
+      "id": "MiniMax-M2.7-32K",
+      "name": "MiniMax-M2.7-32K",
+      "provider": "minimax",
+      "vision": false,
+      "contextWindow": 32000,
+      "description": "MiniMax M2.7 系列，32K 上下文"
+    },
+    {
+      "id": "MiniMax-VL-01",
+      "name": "MiniMax-VL-01",
+      "provider": "minimax",
+      "vision": true,
+      "contextWindow": 32000,
+      "description": "MiniMax 视觉模型，支持图片理解"
+    },
+    {
+      "id": "deepseek-chat",
+      "name": "DeepSeek Chat",
+      "provider": "openrouter",
+      "vision": false,
+      "contextWindow": 64000,
+      "description": "DeepSeek V3 via OpenRouter"
+    },
+    {
+      "id": "qwen2.5-72b-instruct",
+      "name": "Qwen2.5-72B",
+      "provider": "openrouter",
+      "vision": false,
+      "contextWindow": 32000,
+      "description": "通义千问 72B via OpenRouter"
+    },
+    {
+      "id": "local-default",
+      "name": "本地模型（默认）",
+      "provider": "local",
+      "vision": false,
+      "contextWindow": 8192,
+      "description": "本地 Ollama/LM Studio 模型，请在 providers.json 中配置地址"
+    }
+  ]
+}

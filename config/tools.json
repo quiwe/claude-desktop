@@ -1,0 +1,95 @@
+{
+  "tools": [
+    {
+      "id": "read_file",
+      "name": "读取文件",
+      "description": "读取本地文件内容",
+      "icon": "file-text",
+      "category": "file",
+      "enabledByDefault": true
+    },
+    {
+      "id": "write_file",
+      "name": "写入文件",
+      "description": "创建或覆写本地文件",
+      "icon": "file-plus",
+      "category": "file",
+      "enabledByDefault": true
+    },
+    {
+      "id": "run_terminal",
+      "name": "终端命令",
+      "description": "在本地终端执行命令",
+      "icon": "terminal",
+      "category": "system",
+      "enabledByDefault": true
+    },
+    {
+      "id": "list_directory",
+      "name": "列出目录",
+      "description": "列出目录结构和文件列表",
+      "icon": "folder",
+      "category": "file",
+      "enabledByDefault": true
+    },
+    {
+      "id": "read_pdf",
+      "name": "读取 PDF",
+      "description": "解析并提取 PDF 文档内容",
+      "icon": "file-text",
+      "category": "document",
+      "enabledByDefault": true
+    },
+    {
+      "id": "preview_web",
+      "name": "网页预览",
+      "description": "在浏览器中预览 HTML 页面",
+      "icon": "globe",
+      "category": "system",
+      "enabledByDefault": false
+    },
+    {
+      "id": "read_image",
+      "name": "读取图片",
+      "description": "读取并分析图片内容（包括 RAW 格式）",
+      "icon": "image",
+      "category": "media",
+      "enabledByDefault": true
+    },
+    {
+      "id": "search_code",
+      "name": "代码搜索",
+      "description": "在项目中搜索代码片段",
+      "icon": "search",
+      "category": "code",
+      "enabledByDefault": false
+    }
+  ],
+  "categories": [
+    {
+      "id": "file",
+      "name": "文件操作",
+      "icon": "folder"
+    },
+    {
+      "id": "system",
+      "name": "系统操作",
+      "icon": "monitor"
+    },
+    {
+      "id": "document",
+      "name": "文档处理",
+      "icon": "file-text"
+    },
+    {
+      "id": "media",
+      "name": "媒体处理",
+      "icon": "image"
+    },
+    {
+      "id": "code",
+      "name": "代码工具",
+      "icon": "code"
+    }
+  ]
+}

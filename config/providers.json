@@ -1,0 +1,95 @@
+{
+  "providers": [
+    {
+      "id": "anthropic",
+      "name": "Anthropic",
+      "type": "remote",
+      "baseUrl": "https://api.anthropic.com/v1",
+      "authType": "api_key",
+      "envKey": "ANTHROPIC_API_KEY",
+      "models": ["claude-sonnet-4-20250514", "claude-opus-4-20250514", "claude-haiku-4-20250514"],
+      "enabled": false,
+      "defaultModel": "claude-sonnet-4-20250514",
+      "priority": 10,
+      "description": "Anthropic Claude 系列模型"
+    },
+    {
+      "id": "openai",
+      "name": "OpenAI",
+      "type": "remote",
+      "baseUrl": "https://api.openai.com/v1",
+      "authType": "api_key",
+      "envKey": "OPENAI_API_KEY",
+      "models": ["gpt-4o", "gpt-4o-mini"],
+      "enabled": false,
+      "defaultModel": "gpt-4o",
+      "priority": 9,
+      "description": "OpenAI GPT 系列模型"
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "type": "remote",
+      "baseUrl": "https://api.minimax.chat/v1",
+      "authType": "bearer",
+      "envKey": "MINIMAX_API_KEY",
+      "models": ["MiniMax-M2.7-32K", "MiniMax-VL-01"],
+      "enabled": true,
+      "defaultModel": "MiniMax-M2.7-32K",
+      "priority": 8,
+      "description": "MiniMax 海螺 AI（需在设置中填入 API Key）"
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "type": "remote",
+      "baseUrl": "https://openrouter.ai/api/v1",
+      "authType": "api_key",
+      "envKey": "OPENROUTER_API_KEY",
+      "models": ["deepseek-chat", "qwen2.5-72b-instruct"],
+      "enabled": false,
+      "defaultModel": "deepseek-chat",
+      "priority": 7,
+      "description": "OpenRouter 聚合多个模型（需申请 OpenRouter Key）"
+    },
+    {
+      "id": "ollama",
+      "name": "Ollama",
+      "type": "local",
+      "baseUrl": "http://127.0.0.1:11434/v1",
+      "authType": "none",
+      "envKey": "",
+      "models": [],
+      "enabled": false,
+      "defaultModel": "llama3",
+      "priority": 5,
+      "description": "Ollama 本地模型（默认端口 11434）"
+    },
+    {
+      "id": "lmstudio",
+      "name": "LM Studio",
+      "type": "local",
+      "baseUrl": "http://127.0.0.1:1234/v1",
+      "authType": "none",
+      "envKey": "",
+      "models": [],
+      "enabled": false,
+      "defaultModel": "local-model",
+      "priority": 4,
+      "description": "LM Studio 本地模型（默认端口 1234）"
+    },
+    {
+      "id": "openai-compatible",
+      "name": "OpenAI 兼容接口",
+      "type": "local",
+      "baseUrl": "http://127.0.0.1:8080/v1",
+      "authType": "api_key",
+      "envKey": "",
+      "models": [],
+      "enabled": false,
+      "defaultModel": "compatible-model",
+      "priority": 3,
+      "description": "接入任意 OpenAI 兼容 API（如 vLLM、Text Generation WebUI 等）"
+    }
+  ]
+}
